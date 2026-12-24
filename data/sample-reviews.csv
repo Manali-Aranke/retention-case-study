@@ -1,0 +1,601 @@
+review_id,year,service_line,status,overall_rating,recommend,pros,cons
+R0001,2022,Audit,Current,3,Yes,hybrid working is trusted; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0002,2019,Audit,Current,2,No,hybrid working is trusted,pay has not kept up with living costs; promotion is slow after year two
+R0003,2020,Technology,Former,5,Yes,managers give useful feedback; workload is fine outside busy season; good training and exam support,pay has not kept up with living costs
+R0004,2021,Technology,Former,4,No,managers give useful feedback; good training and exam support,pay has not kept up with living costs
+R0005,2023,Consulting,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,office days change at short notice
+R0006,2021,Technology,Former,3,Yes,workload is fine outside busy season; managers give useful feedback,no time to use the training budget; promotion is slow after year two
+R0007,2021,Technology,Former,3,Yes,workload is fine outside busy season; good training and exam support,pay has not kept up with living costs; feedback depends on the manager you get
+R0008,2019,Technology,Former,4,Yes,clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0009,2020,Consulting,Current,4,No,good training and exam support; workload is fine outside busy season,promotion is slow after year two
+R0010,2021,Audit,Former,1,No,hybrid working is trusted,promotion is slow after year two; long hours in busy season; pay has not kept up with living costs
+R0011,2022,Technology,Current,1,No,clear path to promotion,no time to use the training budget; feedback depends on the manager you get; pay has not kept up with living costs
+R0012,2020,Tax,Current,4,No,workload is fine outside busy season; good training and exam support,promotion is slow after year two
+R0013,2020,Consulting,Current,1,No,clear path to promotion,feedback depends on the manager you get; long hours in busy season; office days change at short notice
+R0014,2020,Audit,Current,5,Yes,good training and exam support; pay is fair for the level; managers give useful feedback,long hours in busy season
+R0015,2020,Technology,Current,5,Yes,clear path to promotion; hybrid working is trusted; workload is fine outside busy season,pay has not kept up with living costs
+R0016,2020,Tax,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,office days change at short notice
+R0017,2019,Audit,Current,4,No,managers give useful feedback; pay is fair for the level,long hours in busy season
+R0018,2022,Tax,Former,4,Yes,hybrid working is trusted; clear path to promotion,feedback depends on the manager you get
+R0019,2023,Tax,Current,3,Yes,good training and exam support; hybrid working is trusted,pay has not kept up with living costs; long hours in busy season
+R0020,2022,Audit,Current,4,Yes,managers give useful feedback; good training and exam support,long hours in busy season
+R0021,2022,Legal,Former,4,Yes,hybrid working is trusted; clear path to promotion,pay has not kept up with living costs
+R0022,2022,Consulting,Former,4,Yes,pay is fair for the level; clear path to promotion,office days change at short notice
+R0023,2019,Tax,Former,4,No,hybrid working is trusted; good training and exam support,feedback depends on the manager you get
+R0024,2022,Consulting,Former,4,Yes,clear path to promotion; managers give useful feedback,no time to use the training budget
+R0025,2022,Audit,Current,5,Yes,hybrid working is trusted; good training and exam support; clear path to promotion,long hours in busy season
+R0026,2020,Audit,Former,4,Yes,clear path to promotion; managers give useful feedback,pay has not kept up with living costs
+R0027,2022,Consulting,Current,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0028,2021,Consulting,Current,5,Yes,pay is fair for the level; clear path to promotion; good training and exam support,office days change at short notice
+R0029,2020,Tax,Current,3,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season; pay has not kept up with living costs
+R0030,2019,Consulting,Current,4,Yes,good training and exam support; pay is fair for the level,feedback depends on the manager you get
+R0031,2022,Technology,Former,2,No,hybrid working is trusted,promotion is slow after year two; pay has not kept up with living costs
+R0032,2021,Tax,Former,2,Yes,pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0033,2020,Consulting,Current,3,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get; office days change at short notice
+R0034,2019,Tax,Former,2,No,hybrid working is trusted,promotion is slow after year two; long hours in busy season
+R0035,2019,Consulting,Current,4,Yes,pay is fair for the level; clear path to promotion,office days change at short notice
+R0036,2023,Technology,Current,3,No,good training and exam support; hybrid working is trusted,long hours in busy season; promotion is slow after year two
+R0037,2022,Technology,Former,4,Yes,workload is fine outside busy season; hybrid working is trusted,promotion is slow after year two
+R0038,2023,Audit,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs
+R0039,2019,Consulting,Former,4,Yes,hybrid working is trusted; managers give useful feedback,no time to use the training budget
+R0040,2023,Tax,Former,4,Yes,clear path to promotion; good training and exam support,office days change at short notice
+R0041,2021,Audit,Current,3,No,good training and exam support; pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0042,2021,Technology,Former,4,No,managers give useful feedback; pay is fair for the level,office days change at short notice
+R0043,2022,Technology,Former,4,Yes,workload is fine outside busy season; clear path to promotion,pay has not kept up with living costs
+R0044,2023,Audit,Current,3,No,managers give useful feedback; workload is fine outside busy season,office days change at short notice; pay has not kept up with living costs
+R0045,2021,Tax,Current,4,Yes,workload is fine outside busy season; good training and exam support,pay has not kept up with living costs
+R0046,2019,Consulting,Former,5,Yes,workload is fine outside busy season; good training and exam support; hybrid working is trusted,promotion is slow after year two
+R0047,2019,Consulting,Current,3,Yes,clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get; office days change at short notice
+R0048,2021,Tax,Current,4,Yes,managers give useful feedback; pay is fair for the level,long hours in busy season
+R0049,2020,Tax,Current,3,No,managers give useful feedback; good training and exam support,office days change at short notice; long hours in busy season
+R0050,2019,Technology,Current,3,Yes,workload is fine outside busy season; hybrid working is trusted,no time to use the training budget; pay has not kept up with living costs
+R0051,2023,Audit,Former,2,No,pay is fair for the level,promotion is slow after year two; feedback depends on the manager you get
+R0052,2021,Audit,Former,4,No,good training and exam support; clear path to promotion,pay has not kept up with living costs
+R0053,2023,Audit,Current,3,Yes,good training and exam support; managers give useful feedback,office days change at short notice; pay has not kept up with living costs
+R0054,2020,Consulting,Current,5,Yes,pay is fair for the level; hybrid working is trusted; workload is fine outside busy season,promotion is slow after year two
+R0055,2022,Audit,Current,3,No,clear path to promotion; pay is fair for the level,feedback depends on the manager you get; long hours in busy season
+R0056,2021,Tax,Current,4,Yes,managers give useful feedback; hybrid working is trusted,long hours in busy season
+R0057,2019,Audit,Current,2,Yes,managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0058,2020,Technology,Former,4,Yes,pay is fair for the level; hybrid working is trusted,feedback depends on the manager you get
+R0059,2023,Audit,Former,4,No,clear path to promotion; hybrid working is trusted,long hours in busy season
+R0060,2019,Tax,Current,3,Yes,pay is fair for the level; good training and exam support,promotion is slow after year two; long hours in busy season
+R0061,2023,Audit,Current,2,No,workload is fine outside busy season,promotion is slow after year two; feedback depends on the manager you get
+R0062,2020,Consulting,Current,3,Yes,pay is fair for the level; workload is fine outside busy season,promotion is slow after year two; feedback depends on the manager you get
+R0063,2021,Audit,Current,2,Yes,clear path to promotion,long hours in busy season; pay has not kept up with living costs
+R0064,2020,Tax,Former,4,Yes,hybrid working is trusted; managers give useful feedback,promotion is slow after year two
+R0065,2022,Audit,Current,3,No,good training and exam support; clear path to promotion,pay has not kept up with living costs; long hours in busy season
+R0066,2021,Tax,Current,5,Yes,pay is fair for the level; hybrid working is trusted; good training and exam support,promotion is slow after year two
+R0067,2019,Audit,Current,5,Yes,hybrid working is trusted; pay is fair for the level; clear path to promotion,feedback depends on the manager you get
+R0068,2021,Consulting,Current,3,Yes,good training and exam support; hybrid working is trusted,long hours in busy season; promotion is slow after year two
+R0069,2022,Tax,Former,2,Yes,workload is fine outside busy season,feedback depends on the manager you get; promotion is slow after year two
+R0070,2022,Technology,Current,5,Yes,managers give useful feedback; pay is fair for the level; workload is fine outside busy season,no time to use the training budget
+R0071,2022,Audit,Former,3,No,pay is fair for the level; clear path to promotion,feedback depends on the manager you get; long hours in busy season
+R0072,2020,Consulting,Current,4,Yes,good training and exam support; clear path to promotion,feedback depends on the manager you get
+R0073,2023,Tax,Current,3,Yes,good training and exam support; managers give useful feedback,promotion is slow after year two; long hours in busy season
+R0074,2023,Tax,Former,2,No,hybrid working is trusted,promotion is slow after year two; no time to use the training budget
+R0075,2022,Consulting,Current,4,Yes,good training and exam support; workload is fine outside busy season,feedback depends on the manager you get
+R0076,2023,Audit,Current,5,Yes,hybrid working is trusted; clear path to promotion; workload is fine outside busy season,no time to use the training budget
+R0077,2019,Consulting,Former,4,Yes,pay is fair for the level; clear path to promotion,no time to use the training budget
+R0078,2019,Technology,Former,3,No,clear path to promotion; workload is fine outside busy season,no time to use the training budget; pay has not kept up with living costs
+R0079,2019,Tax,Former,2,No,workload is fine outside busy season,promotion is slow after year two; pay has not kept up with living costs
+R0080,2023,Consulting,Former,4,Yes,clear path to promotion; managers give useful feedback,long hours in busy season
+R0081,2021,Audit,Former,4,Yes,hybrid working is trusted; managers give useful feedback,promotion is slow after year two
+R0082,2019,Tax,Former,2,No,clear path to promotion,pay has not kept up with living costs; long hours in busy season
+R0083,2020,Audit,Current,2,No,good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0084,2021,Consulting,Current,4,Yes,clear path to promotion; hybrid working is trusted,feedback depends on the manager you get
+R0085,2019,Audit,Former,4,Yes,clear path to promotion; managers give useful feedback,long hours in busy season
+R0086,2023,Consulting,Former,5,Yes,good training and exam support; hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0087,2022,Audit,Current,4,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season
+R0088,2023,Consulting,Current,5,Yes,good training and exam support; clear path to promotion; pay is fair for the level,office days change at short notice
+R0089,2022,Tax,Former,3,No,workload is fine outside busy season; good training and exam support,pay has not kept up with living costs; promotion is slow after year two
+R0090,2019,Audit,Current,2,No,clear path to promotion,feedback depends on the manager you get; long hours in busy season
+R0091,2023,Audit,Current,3,No,good training and exam support; workload is fine outside busy season,promotion is slow after year two; pay has not kept up with living costs
+R0092,2020,Technology,Former,3,No,clear path to promotion; good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0093,2021,Tax,Current,4,Yes,good training and exam support; clear path to promotion,long hours in busy season
+R0094,2023,Technology,Current,2,No,pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0095,2020,Tax,Current,4,Yes,hybrid working is trusted; managers give useful feedback,pay has not kept up with living costs
+R0096,2020,Audit,Current,3,Yes,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two; pay has not kept up with living costs
+R0097,2019,Tax,Current,4,Yes,hybrid working is trusted; pay is fair for the level,promotion is slow after year two
+R0098,2023,Audit,Current,3,No,hybrid working is trusted; pay is fair for the level,long hours in busy season; no time to use the training budget
+R0099,2019,Tax,Current,5,Yes,clear path to promotion; good training and exam support; managers give useful feedback,long hours in busy season
+R0100,2023,Consulting,Current,4,Yes,clear path to promotion; managers give useful feedback,pay has not kept up with living costs
+R0101,2019,Audit,Current,5,Yes,clear path to promotion; good training and exam support; hybrid working is trusted,long hours in busy season
+R0102,2023,Technology,Former,2,No,managers give useful feedback,no time to use the training budget; pay has not kept up with living costs
+R0103,2021,Audit,Former,4,Yes,pay is fair for the level; clear path to promotion,feedback depends on the manager you get
+R0104,2021,Audit,Current,3,Yes,good training and exam support; managers give useful feedback,promotion is slow after year two; long hours in busy season
+R0105,2020,Consulting,Current,3,No,good training and exam support; pay is fair for the level,office days change at short notice; feedback depends on the manager you get
+R0106,2020,Consulting,Former,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0107,2023,Technology,Current,4,No,managers give useful feedback; hybrid working is trusted,pay has not kept up with living costs
+R0108,2019,Consulting,Former,2,No,pay is fair for the level,promotion is slow after year two; office days change at short notice
+R0109,2021,Consulting,Current,5,Yes,workload is fine outside busy season; clear path to promotion; good training and exam support,feedback depends on the manager you get
+R0110,2020,Technology,Former,3,Yes,clear path to promotion; hybrid working is trusted,pay has not kept up with living costs; no time to use the training budget
+R0111,2021,Audit,Former,2,No,good training and exam support,promotion is slow after year two; long hours in busy season
+R0112,2021,Audit,Former,4,Yes,clear path to promotion; hybrid working is trusted,feedback depends on the manager you get
+R0113,2021,Legal,Current,4,Yes,hybrid working is trusted; good training and exam support,pay has not kept up with living costs
+R0114,2020,Tax,Current,3,Yes,clear path to promotion; hybrid working is trusted,pay has not kept up with living costs; long hours in busy season
+R0115,2022,Consulting,Current,4,Yes,managers give useful feedback; hybrid working is trusted,promotion is slow after year two
+R0116,2022,Consulting,Former,2,No,pay is fair for the level,promotion is slow after year two; long hours in busy season
+R0117,2020,Audit,Current,2,Yes,good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0118,2019,Audit,Former,2,Yes,good training and exam support,long hours in busy season; promotion is slow after year two
+R0119,2019,Audit,Former,5,Yes,managers give useful feedback; clear path to promotion; good training and exam support,long hours in busy season
+R0120,2022,Audit,Former,2,Yes,good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0121,2022,Consulting,Current,3,No,good training and exam support; hybrid working is trusted,promotion is slow after year two; feedback depends on the manager you get
+R0122,2021,Technology,Current,5,Yes,hybrid working is trusted; managers give useful feedback; clear path to promotion,pay has not kept up with living costs
+R0123,2021,Consulting,Former,4,Yes,pay is fair for the level; hybrid working is trusted,long hours in busy season
+R0124,2023,Tax,Current,5,Yes,good training and exam support; hybrid working is trusted; managers give useful feedback,promotion is slow after year two
+R0125,2021,Audit,Current,3,Yes,pay is fair for the level; hybrid working is trusted,long hours in busy season; promotion is slow after year two
+R0126,2023,Legal,Former,3,No,clear path to promotion; managers give useful feedback,pay has not kept up with living costs; no time to use the training budget
+R0127,2023,Tax,Current,3,No,managers give useful feedback; clear path to promotion,office days change at short notice; long hours in busy season
+R0128,2022,Audit,Current,4,No,managers give useful feedback; pay is fair for the level,long hours in busy season
+R0129,2021,Technology,Current,3,No,pay is fair for the level; good training and exam support,promotion is slow after year two; office days change at short notice
+R0130,2020,Tax,Current,5,No,clear path to promotion; good training and exam support; managers give useful feedback,pay has not kept up with living costs
+R0131,2022,Audit,Current,5,Yes,pay is fair for the level; clear path to promotion; workload is fine outside busy season,no time to use the training budget
+R0132,2019,Audit,Former,4,Yes,good training and exam support; hybrid working is trusted,long hours in busy season
+R0133,2020,Audit,Current,3,Yes,managers give useful feedback; hybrid working is trusted,pay has not kept up with living costs; promotion is slow after year two
+R0134,2019,Tax,Current,4,Yes,managers give useful feedback; hybrid working is trusted,pay has not kept up with living costs
+R0135,2019,Technology,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,no time to use the training budget
+R0136,2022,Audit,Current,3,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season; pay has not kept up with living costs
+R0137,2020,Technology,Current,1,No,pay is fair for the level,office days change at short notice; long hours in busy season; feedback depends on the manager you get
+R0138,2022,Audit,Current,5,Yes,hybrid working is trusted; managers give useful feedback; pay is fair for the level,long hours in busy season
+R0139,2020,Audit,Former,2,No,clear path to promotion,long hours in busy season; office days change at short notice
+R0140,2022,Audit,Current,2,No,managers give useful feedback,long hours in busy season; no time to use the training budget
+R0141,2019,Audit,Current,3,Yes,hybrid working is trusted; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0142,2021,Audit,Current,5,Yes,pay is fair for the level; workload is fine outside busy season; hybrid working is trusted,feedback depends on the manager you get
+R0143,2021,Consulting,Former,5,Yes,managers give useful feedback; pay is fair for the level; hybrid working is trusted,promotion is slow after year two
+R0144,2019,Audit,Current,4,Yes,hybrid working is trusted; pay is fair for the level,long hours in busy season
+R0145,2022,Technology,Former,4,Yes,clear path to promotion; hybrid working is trusted,no time to use the training budget
+R0146,2021,Tax,Former,3,No,hybrid working is trusted; good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0147,2023,Consulting,Former,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0148,2020,Audit,Current,2,No,hybrid working is trusted,long hours in busy season; pay has not kept up with living costs
+R0149,2020,Consulting,Current,5,No,good training and exam support; hybrid working is trusted; pay is fair for the level,feedback depends on the manager you get
+R0150,2023,Legal,Current,3,No,workload is fine outside busy season; good training and exam support,promotion is slow after year two; pay has not kept up with living costs
+R0151,2022,Tax,Former,4,Yes,good training and exam support; workload is fine outside busy season,promotion is slow after year two
+R0152,2021,Audit,Former,1,No,good training and exam support,feedback depends on the manager you get; promotion is slow after year two; long hours in busy season
+R0153,2023,Consulting,Former,1,No,good training and exam support,feedback depends on the manager you get; pay has not kept up with living costs; office days change at short notice
+R0154,2023,Audit,Current,3,No,pay is fair for the level; hybrid working is trusted,promotion is slow after year two; long hours in busy season
+R0155,2021,Audit,Current,2,No,clear path to promotion,office days change at short notice; pay has not kept up with living costs
+R0156,2023,Consulting,Former,5,Yes,managers give useful feedback; good training and exam support; workload is fine outside busy season,pay has not kept up with living costs
+R0157,2022,Audit,Current,3,No,pay is fair for the level; clear path to promotion,long hours in busy season; no time to use the training budget
+R0158,2021,Technology,Former,2,No,hybrid working is trusted,no time to use the training budget; promotion is slow after year two
+R0159,2020,Audit,Current,4,No,good training and exam support; workload is fine outside busy season,promotion is slow after year two
+R0160,2023,Audit,Former,4,Yes,pay is fair for the level; clear path to promotion,feedback depends on the manager you get
+R0161,2020,Technology,Former,5,No,clear path to promotion; workload is fine outside busy season; managers give useful feedback,pay has not kept up with living costs
+R0162,2022,Tax,Former,3,Yes,good training and exam support; managers give useful feedback,pay has not kept up with living costs; long hours in busy season
+R0163,2021,Audit,Current,4,Yes,good training and exam support; pay is fair for the level,promotion is slow after year two
+R0164,2019,Audit,Former,4,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0165,2019,Consulting,Current,1,No,managers give useful feedback,office days change at short notice; pay has not kept up with living costs; no time to use the training budget
+R0166,2019,Tax,Current,4,Yes,managers give useful feedback; good training and exam support,pay has not kept up with living costs
+R0167,2022,Consulting,Current,3,No,good training and exam support; clear path to promotion,office days change at short notice; long hours in busy season
+R0168,2021,Legal,Current,4,Yes,managers give useful feedback; hybrid working is trusted,long hours in busy season
+R0169,2021,Tax,Current,5,Yes,managers give useful feedback; pay is fair for the level; clear path to promotion,long hours in busy season
+R0170,2022,Audit,Former,5,Yes,managers give useful feedback; good training and exam support; hybrid working is trusted,long hours in busy season
+R0171,2022,Tax,Current,3,No,hybrid working is trusted; workload is fine outside busy season,pay has not kept up with living costs; promotion is slow after year two
+R0172,2022,Tax,Current,3,Yes,hybrid working is trusted; good training and exam support,long hours in busy season; promotion is slow after year two
+R0173,2019,Audit,Former,3,No,hybrid working is trusted; workload is fine outside busy season,feedback depends on the manager you get; promotion is slow after year two
+R0174,2020,Technology,Former,3,Yes,hybrid working is trusted; workload is fine outside busy season,pay has not kept up with living costs; feedback depends on the manager you get
+R0175,2021,Tax,Current,5,Yes,workload is fine outside busy season; clear path to promotion; pay is fair for the level,feedback depends on the manager you get
+R0176,2020,Technology,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,no time to use the training budget
+R0177,2023,Audit,Current,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0178,2022,Technology,Current,4,Yes,workload is fine outside busy season; hybrid working is trusted,no time to use the training budget
+R0179,2022,Consulting,Current,5,Yes,managers give useful feedback; pay is fair for the level; hybrid working is trusted,long hours in busy season
+R0180,2021,Consulting,Current,2,No,clear path to promotion,office days change at short notice; long hours in busy season
+R0181,2023,Tax,Current,4,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season
+R0182,2021,Tax,Former,4,Yes,managers give useful feedback; pay is fair for the level,no time to use the training budget
+R0183,2023,Consulting,Current,5,Yes,hybrid working is trusted; workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get
+R0184,2020,Tax,Current,4,Yes,workload is fine outside busy season; pay is fair for the level,feedback depends on the manager you get
+R0185,2019,Tax,Current,5,Yes,good training and exam support; managers give useful feedback; pay is fair for the level,office days change at short notice
+R0186,2019,Tax,Current,4,Yes,pay is fair for the level; hybrid working is trusted,promotion is slow after year two
+R0187,2020,Audit,Current,4,No,hybrid working is trusted; good training and exam support,pay has not kept up with living costs
+R0188,2023,Consulting,Former,4,Yes,hybrid working is trusted; workload is fine outside busy season,feedback depends on the manager you get
+R0189,2021,Audit,Current,2,No,managers give useful feedback,promotion is slow after year two; long hours in busy season
+R0190,2023,Consulting,Former,3,No,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs; office days change at short notice
+R0191,2019,Audit,Current,3,No,pay is fair for the level; good training and exam support,long hours in busy season; promotion is slow after year two
+R0192,2021,Audit,Current,1,No,pay is fair for the level,long hours in busy season; office days change at short notice; promotion is slow after year two
+R0193,2020,Audit,Current,4,Yes,clear path to promotion; managers give useful feedback,pay has not kept up with living costs
+R0194,2021,Tax,Current,5,Yes,good training and exam support; clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get
+R0195,2022,Consulting,Current,3,No,pay is fair for the level; workload is fine outside busy season,promotion is slow after year two; no time to use the training budget
+R0196,2021,Tax,Current,5,Yes,pay is fair for the level; hybrid working is trusted; workload is fine outside busy season,feedback depends on the manager you get
+R0197,2021,Tax,Former,1,No,good training and exam support,long hours in busy season; promotion is slow after year two; feedback depends on the manager you get
+R0198,2019,Consulting,Former,4,Yes,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get
+R0199,2021,Consulting,Current,3,No,managers give useful feedback; good training and exam support,long hours in busy season; pay has not kept up with living costs
+R0200,2022,Tax,Current,5,Yes,good training and exam support; workload is fine outside busy season; hybrid working is trusted,feedback depends on the manager you get
+R0201,2021,Technology,Current,3,No,hybrid working is trusted; managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0202,2019,Technology,Current,3,Yes,workload is fine outside busy season; managers give useful feedback,pay has not kept up with living costs; no time to use the training budget
+R0203,2022,Audit,Current,3,No,hybrid working is trusted; workload is fine outside busy season,promotion is slow after year two; feedback depends on the manager you get
+R0204,2022,Consulting,Current,3,Yes,clear path to promotion; pay is fair for the level,long hours in busy season; office days change at short notice
+R0205,2023,Audit,Former,4,Yes,managers give useful feedback; clear path to promotion,long hours in busy season
+R0206,2021,Consulting,Former,3,Yes,managers give useful feedback; hybrid working is trusted,promotion is slow after year two; no time to use the training budget
+R0207,2020,Legal,Former,3,No,managers give useful feedback; clear path to promotion,office days change at short notice; no time to use the training budget
+R0208,2022,Tax,Current,3,Yes,good training and exam support; managers give useful feedback,pay has not kept up with living costs; office days change at short notice
+R0209,2021,Tax,Current,5,Yes,pay is fair for the level; clear path to promotion; good training and exam support,long hours in busy season
+R0210,2021,Technology,Current,2,No,hybrid working is trusted,promotion is slow after year two; no time to use the training budget
+R0211,2019,Audit,Current,4,Yes,clear path to promotion; managers give useful feedback,long hours in busy season
+R0212,2020,Technology,Current,5,Yes,good training and exam support; managers give useful feedback; clear path to promotion,pay has not kept up with living costs
+R0213,2019,Consulting,Former,4,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season
+R0214,2019,Tax,Former,3,Yes,clear path to promotion; workload is fine outside busy season,office days change at short notice; no time to use the training budget
+R0215,2023,Technology,Current,4,No,workload is fine outside busy season; pay is fair for the level,feedback depends on the manager you get
+R0216,2021,Consulting,Former,3,No,hybrid working is trusted; pay is fair for the level,promotion is slow after year two; long hours in busy season
+R0217,2020,Audit,Current,4,Yes,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get
+R0218,2022,Legal,Current,3,Yes,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs; promotion is slow after year two
+R0219,2022,Audit,Former,4,Yes,hybrid working is trusted; clear path to promotion,feedback depends on the manager you get
+R0220,2019,Technology,Current,1,No,good training and exam support,pay has not kept up with living costs; feedback depends on the manager you get; promotion is slow after year two
+R0221,2021,Tax,Current,4,Yes,workload is fine outside busy season; pay is fair for the level,promotion is slow after year two
+R0222,2023,Audit,Current,4,Yes,managers give useful feedback; clear path to promotion,long hours in busy season
+R0223,2021,Audit,Current,3,No,hybrid working is trusted; managers give useful feedback,pay has not kept up with living costs; long hours in busy season
+R0224,2023,Audit,Current,1,No,clear path to promotion,long hours in busy season; pay has not kept up with living costs; office days change at short notice
+R0225,2022,Tax,Current,5,Yes,workload is fine outside busy season; clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0226,2020,Audit,Current,5,Yes,hybrid working is trusted; clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0227,2021,Consulting,Current,4,Yes,pay is fair for the level; good training and exam support,long hours in busy season
+R0228,2019,Audit,Current,4,Yes,hybrid working is trusted; workload is fine outside busy season,feedback depends on the manager you get
+R0229,2020,Technology,Current,4,Yes,managers give useful feedback; hybrid working is trusted,pay has not kept up with living costs
+R0230,2023,Audit,Former,3,Yes,workload is fine outside busy season; managers give useful feedback,promotion is slow after year two; no time to use the training budget
+R0231,2021,Audit,Former,4,Yes,clear path to promotion; workload is fine outside busy season,no time to use the training budget
+R0232,2020,Tax,Current,5,Yes,clear path to promotion; managers give useful feedback; hybrid working is trusted,pay has not kept up with living costs
+R0233,2019,Legal,Current,1,No,pay is fair for the level,long hours in busy season; promotion is slow after year two; no time to use the training budget
+R0234,2020,Consulting,Current,4,Yes,good training and exam support; hybrid working is trusted,feedback depends on the manager you get
+R0235,2021,Consulting,Former,3,No,pay is fair for the level; good training and exam support,long hours in busy season; office days change at short notice
+R0236,2023,Audit,Former,2,No,hybrid working is trusted,feedback depends on the manager you get; long hours in busy season
+R0237,2021,Audit,Current,4,Yes,clear path to promotion; hybrid working is trusted,long hours in busy season
+R0238,2019,Audit,Current,3,No,workload is fine outside busy season; hybrid working is trusted,pay has not kept up with living costs; promotion is slow after year two
+R0239,2023,Audit,Current,3,Yes,clear path to promotion; pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0240,2020,Audit,Current,4,Yes,hybrid working is trusted; pay is fair for the level,promotion is slow after year two
+R0241,2023,Consulting,Current,4,Yes,managers give useful feedback; good training and exam support,long hours in busy season
+R0242,2023,Audit,Former,2,No,workload is fine outside busy season,office days change at short notice; pay has not kept up with living costs
+R0243,2021,Tax,Former,2,No,pay is fair for the level,long hours in busy season; no time to use the training budget
+R0244,2023,Consulting,Current,5,Yes,pay is fair for the level; good training and exam support; managers give useful feedback,promotion is slow after year two
+R0245,2020,Consulting,Current,2,No,hybrid working is trusted,promotion is slow after year two; long hours in busy season
+R0246,2019,Consulting,Current,4,No,workload is fine outside busy season; hybrid working is trusted,pay has not kept up with living costs
+R0247,2023,Technology,Former,4,Yes,pay is fair for the level; hybrid working is trusted,promotion is slow after year two
+R0248,2023,Audit,Former,2,No,good training and exam support,promotion is slow after year two; feedback depends on the manager you get
+R0249,2022,Consulting,Current,4,Yes,hybrid working is trusted; good training and exam support,feedback depends on the manager you get
+R0250,2021,Tax,Former,3,Yes,pay is fair for the level; managers give useful feedback,no time to use the training budget; promotion is slow after year two
+R0251,2020,Legal,Former,5,Yes,hybrid working is trusted; managers give useful feedback; pay is fair for the level,promotion is slow after year two
+R0252,2020,Audit,Current,3,Yes,managers give useful feedback; hybrid working is trusted,long hours in busy season; pay has not kept up with living costs
+R0253,2019,Tax,Current,3,No,good training and exam support; hybrid working is trusted,promotion is slow after year two; feedback depends on the manager you get
+R0254,2019,Consulting,Current,3,No,managers give useful feedback; pay is fair for the level,long hours in busy season; office days change at short notice
+R0255,2022,Tax,Current,4,Yes,pay is fair for the level; good training and exam support,promotion is slow after year two
+R0256,2020,Audit,Former,3,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0257,2020,Tax,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two
+R0258,2023,Audit,Current,3,No,good training and exam support; managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0259,2021,Audit,Current,3,Yes,hybrid working is trusted; workload is fine outside busy season,no time to use the training budget; promotion is slow after year two
+R0260,2021,Tax,Former,5,Yes,hybrid working is trusted; good training and exam support; managers give useful feedback,long hours in busy season
+R0261,2019,Technology,Former,4,Yes,hybrid working is trusted; workload is fine outside busy season,no time to use the training budget
+R0262,2020,Consulting,Former,2,No,good training and exam support,feedback depends on the manager you get; office days change at short notice
+R0263,2019,Technology,Former,1,No,clear path to promotion,no time to use the training budget; feedback depends on the manager you get; pay has not kept up with living costs
+R0264,2022,Technology,Current,5,Yes,hybrid working is trusted; good training and exam support; managers give useful feedback,pay has not kept up with living costs
+R0265,2023,Audit,Current,4,No,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get
+R0266,2019,Tax,Former,4,Yes,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get
+R0267,2022,Consulting,Former,1,No,pay is fair for the level,promotion is slow after year two; office days change at short notice; feedback depends on the manager you get
+R0268,2023,Audit,Current,3,No,clear path to promotion; pay is fair for the level,long hours in busy season; office days change at short notice
+R0269,2021,Audit,Current,4,Yes,pay is fair for the level; good training and exam support,long hours in busy season
+R0270,2019,Legal,Former,2,No,clear path to promotion,feedback depends on the manager you get; long hours in busy season
+R0271,2022,Audit,Former,1,No,hybrid working is trusted,long hours in busy season; feedback depends on the manager you get; pay has not kept up with living costs
+R0272,2019,Consulting,Current,5,Yes,hybrid working is trusted; clear path to promotion; managers give useful feedback,long hours in busy season
+R0273,2019,Technology,Current,5,Yes,workload is fine outside busy season; good training and exam support; hybrid working is trusted,pay has not kept up with living costs
+R0274,2019,Consulting,Current,3,No,managers give useful feedback; good training and exam support,pay has not kept up with living costs; promotion is slow after year two
+R0275,2023,Audit,Former,3,Yes,clear path to promotion; good training and exam support,long hours in busy season; pay has not kept up with living costs
+R0276,2020,Tax,Current,5,Yes,clear path to promotion; hybrid working is trusted; good training and exam support,pay has not kept up with living costs
+R0277,2019,Technology,Current,4,Yes,workload is fine outside busy season; pay is fair for the level,promotion is slow after year two
+R0278,2023,Tax,Current,3,No,clear path to promotion; managers give useful feedback,no time to use the training budget; long hours in busy season
+R0279,2021,Audit,Current,5,Yes,managers give useful feedback; hybrid working is trusted; clear path to promotion,long hours in busy season
+R0280,2019,Audit,Current,5,Yes,clear path to promotion; workload is fine outside busy season; managers give useful feedback,no time to use the training budget
+R0281,2023,Technology,Current,4,Yes,hybrid working is trusted; workload is fine outside busy season,pay has not kept up with living costs
+R0282,2023,Tax,Current,4,Yes,hybrid working is trusted; pay is fair for the level,promotion is slow after year two
+R0283,2020,Audit,Former,4,Yes,hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0284,2020,Audit,Former,3,Yes,good training and exam support; managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0285,2019,Tax,Former,3,Yes,good training and exam support; clear path to promotion,office days change at short notice; long hours in busy season
+R0286,2019,Audit,Former,5,Yes,good training and exam support; hybrid working is trusted; clear path to promotion,feedback depends on the manager you get
+R0287,2021,Tax,Former,4,No,pay is fair for the level; good training and exam support,long hours in busy season
+R0288,2020,Audit,Current,2,No,clear path to promotion,pay has not kept up with living costs; long hours in busy season
+R0289,2021,Audit,Current,2,No,good training and exam support,long hours in busy season; promotion is slow after year two
+R0290,2022,Consulting,Current,4,No,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get
+R0291,2020,Tax,Current,2,No,good training and exam support,office days change at short notice; promotion is slow after year two
+R0292,2022,Technology,Former,5,Yes,workload is fine outside busy season; clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0293,2020,Tax,Current,4,Yes,hybrid working is trusted; clear path to promotion,feedback depends on the manager you get
+R0294,2019,Tax,Former,4,Yes,hybrid working is trusted; managers give useful feedback,promotion is slow after year two
+R0295,2019,Consulting,Current,4,Yes,good training and exam support; workload is fine outside busy season,pay has not kept up with living costs
+R0296,2023,Legal,Current,5,Yes,hybrid working is trusted; clear path to promotion; pay is fair for the level,feedback depends on the manager you get
+R0297,2019,Consulting,Current,5,Yes,clear path to promotion; hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0298,2022,Consulting,Current,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0299,2019,Consulting,Current,5,Yes,pay is fair for the level; good training and exam support; workload is fine outside busy season,office days change at short notice
+R0300,2020,Legal,Current,3,Yes,good training and exam support; hybrid working is trusted,feedback depends on the manager you get; pay has not kept up with living costs
+R0301,2019,Tax,Former,1,No,hybrid working is trusted,long hours in busy season; no time to use the training budget; promotion is slow after year two
+R0302,2020,Audit,Former,4,Yes,hybrid working is trusted; clear path to promotion,pay has not kept up with living costs
+R0303,2022,Tax,Former,3,No,good training and exam support; managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0304,2023,Tax,Current,3,No,hybrid working is trusted; good training and exam support,promotion is slow after year two; long hours in busy season
+R0305,2022,Consulting,Current,4,Yes,managers give useful feedback; good training and exam support,office days change at short notice
+R0306,2023,Audit,Former,2,No,workload is fine outside busy season,pay has not kept up with living costs; feedback depends on the manager you get
+R0307,2019,Consulting,Current,3,Yes,managers give useful feedback; hybrid working is trusted,long hours in busy season; pay has not kept up with living costs
+R0308,2023,Consulting,Current,5,Yes,managers give useful feedback; hybrid working is trusted; pay is fair for the level,long hours in busy season
+R0309,2021,Consulting,Former,5,Yes,managers give useful feedback; hybrid working is trusted; good training and exam support,promotion is slow after year two
+R0310,2019,Tax,Current,4,Yes,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get
+R0311,2021,Consulting,Current,1,No,good training and exam support,promotion is slow after year two; feedback depends on the manager you get; office days change at short notice
+R0312,2021,Consulting,Former,2,No,pay is fair for the level,no time to use the training budget; promotion is slow after year two
+R0313,2022,Technology,Current,4,Yes,pay is fair for the level; hybrid working is trusted,no time to use the training budget
+R0314,2021,Consulting,Current,4,Yes,workload is fine outside busy season; good training and exam support,office days change at short notice
+R0315,2023,Legal,Current,3,Yes,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs; office days change at short notice
+R0316,2019,Audit,Current,2,Yes,good training and exam support,feedback depends on the manager you get; pay has not kept up with living costs
+R0317,2020,Audit,Current,1,No,pay is fair for the level,feedback depends on the manager you get; long hours in busy season; promotion is slow after year two
+R0318,2020,Technology,Current,2,No,good training and exam support,promotion is slow after year two; long hours in busy season
+R0319,2019,Consulting,Current,5,Yes,workload is fine outside busy season; pay is fair for the level; clear path to promotion,office days change at short notice
+R0320,2023,Audit,Current,3,Yes,pay is fair for the level; managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0321,2021,Tax,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two
+R0322,2019,Consulting,Current,4,Yes,workload is fine outside busy season; clear path to promotion,office days change at short notice
+R0323,2019,Audit,Current,4,No,workload is fine outside busy season; hybrid working is trusted,promotion is slow after year two
+R0324,2020,Technology,Current,5,Yes,pay is fair for the level; good training and exam support; workload is fine outside busy season,feedback depends on the manager you get
+R0325,2023,Technology,Current,2,No,workload is fine outside busy season,pay has not kept up with living costs; feedback depends on the manager you get
+R0326,2019,Audit,Current,4,Yes,hybrid working is trusted; good training and exam support,promotion is slow after year two
+R0327,2023,Audit,Current,4,Yes,managers give useful feedback; pay is fair for the level,promotion is slow after year two
+R0328,2019,Technology,Current,1,No,good training and exam support,promotion is slow after year two; pay has not kept up with living costs; office days change at short notice
+R0329,2022,Audit,Current,4,Yes,clear path to promotion; hybrid working is trusted,no time to use the training budget
+R0330,2023,Audit,Former,1,No,managers give useful feedback,promotion is slow after year two; long hours in busy season; pay has not kept up with living costs
+R0331,2020,Audit,Current,4,No,good training and exam support; clear path to promotion,office days change at short notice
+R0332,2022,Tax,Current,4,No,good training and exam support; pay is fair for the level,long hours in busy season
+R0333,2020,Tax,Current,3,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get; promotion is slow after year two
+R0334,2020,Tax,Current,4,Yes,clear path to promotion; pay is fair for the level,long hours in busy season
+R0335,2022,Audit,Current,5,Yes,hybrid working is trusted; managers give useful feedback; pay is fair for the level,long hours in busy season
+R0336,2022,Audit,Former,2,No,hybrid working is trusted,long hours in busy season; promotion is slow after year two
+R0337,2022,Audit,Former,4,Yes,workload is fine outside busy season; pay is fair for the level,feedback depends on the manager you get
+R0338,2019,Audit,Current,2,No,managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0339,2021,Tax,Former,3,Yes,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get; promotion is slow after year two
+R0340,2021,Consulting,Current,4,Yes,good training and exam support; managers give useful feedback,long hours in busy season
+R0341,2020,Legal,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two
+R0342,2019,Legal,Current,3,No,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get; office days change at short notice
+R0343,2022,Tax,Former,1,No,good training and exam support,promotion is slow after year two; long hours in busy season; office days change at short notice
+R0344,2022,Consulting,Current,3,Yes,managers give useful feedback; pay is fair for the level,promotion is slow after year two; long hours in busy season
+R0345,2019,Consulting,Former,4,Yes,clear path to promotion; good training and exam support,feedback depends on the manager you get
+R0346,2020,Technology,Current,3,No,good training and exam support; managers give useful feedback,pay has not kept up with living costs; promotion is slow after year two
+R0347,2023,Tax,Current,4,No,clear path to promotion; managers give useful feedback,no time to use the training budget
+R0348,2019,Technology,Current,5,Yes,hybrid working is trusted; good training and exam support; workload is fine outside busy season,pay has not kept up with living costs
+R0349,2019,Technology,Former,2,No,hybrid working is trusted,feedback depends on the manager you get; promotion is slow after year two
+R0350,2023,Consulting,Former,3,Yes,pay is fair for the level; hybrid working is trusted,promotion is slow after year two; no time to use the training budget
+R0351,2022,Audit,Former,3,No,managers give useful feedback; pay is fair for the level,office days change at short notice; long hours in busy season
+R0352,2022,Tax,Former,2,Yes,workload is fine outside busy season,no time to use the training budget; office days change at short notice
+R0353,2020,Audit,Current,2,No,good training and exam support,long hours in busy season; pay has not kept up with living costs
+R0354,2022,Consulting,Current,4,Yes,managers give useful feedback; good training and exam support,office days change at short notice
+R0355,2021,Consulting,Former,3,Yes,good training and exam support; clear path to promotion,office days change at short notice; long hours in busy season
+R0356,2023,Audit,Former,2,No,managers give useful feedback,promotion is slow after year two; long hours in busy season
+R0357,2020,Consulting,Current,4,Yes,good training and exam support; managers give useful feedback,long hours in busy season
+R0358,2019,Audit,Former,3,Yes,managers give useful feedback; good training and exam support,long hours in busy season; pay has not kept up with living costs
+R0359,2022,Audit,Current,4,Yes,clear path to promotion; workload is fine outside busy season,pay has not kept up with living costs
+R0360,2023,Consulting,Current,4,Yes,hybrid working is trusted; pay is fair for the level,feedback depends on the manager you get
+R0361,2019,Audit,Current,5,Yes,managers give useful feedback; good training and exam support; clear path to promotion,long hours in busy season
+R0362,2023,Consulting,Former,2,No,good training and exam support,long hours in busy season; feedback depends on the manager you get
+R0363,2022,Audit,Former,1,No,pay is fair for the level,promotion is slow after year two; office days change at short notice; long hours in busy season
+R0364,2023,Technology,Current,4,Yes,clear path to promotion; workload is fine outside busy season,pay has not kept up with living costs
+R0365,2022,Consulting,Current,5,Yes,clear path to promotion; hybrid working is trusted; pay is fair for the level,long hours in busy season
+R0366,2022,Tax,Current,3,No,pay is fair for the level; good training and exam support,long hours in busy season; promotion is slow after year two
+R0367,2019,Audit,Current,1,No,hybrid working is trusted,long hours in busy season; feedback depends on the manager you get; promotion is slow after year two
+R0368,2019,Consulting,Current,4,Yes,managers give useful feedback; good training and exam support,promotion is slow after year two
+R0369,2022,Consulting,Former,2,No,clear path to promotion,long hours in busy season; feedback depends on the manager you get
+R0370,2022,Technology,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs
+R0371,2020,Audit,Current,4,Yes,pay is fair for the level; managers give useful feedback,no time to use the training budget
+R0372,2022,Consulting,Former,5,Yes,pay is fair for the level; good training and exam support; clear path to promotion,long hours in busy season
+R0373,2021,Technology,Former,5,Yes,workload is fine outside busy season; pay is fair for the level; hybrid working is trusted,feedback depends on the manager you get
+R0374,2019,Audit,Current,3,Yes,clear path to promotion; hybrid working is trusted,long hours in busy season; feedback depends on the manager you get
+R0375,2020,Consulting,Current,4,Yes,clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get
+R0376,2020,Tax,Current,4,Yes,managers give useful feedback; good training and exam support,long hours in busy season
+R0377,2023,Audit,Current,4,Yes,hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0378,2020,Tax,Current,4,Yes,managers give useful feedback; hybrid working is trusted,promotion is slow after year two
+R0379,2022,Tax,Current,4,No,hybrid working is trusted; workload is fine outside busy season,pay has not kept up with living costs
+R0380,2022,Tax,Current,4,Yes,clear path to promotion; pay is fair for the level,feedback depends on the manager you get
+R0381,2021,Audit,Current,1,No,managers give useful feedback,long hours in busy season; pay has not kept up with living costs; no time to use the training budget
+R0382,2021,Audit,Former,2,No,pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0383,2022,Tax,Current,4,Yes,clear path to promotion; workload is fine outside busy season,office days change at short notice
+R0384,2020,Consulting,Current,5,Yes,workload is fine outside busy season; good training and exam support; pay is fair for the level,office days change at short notice
+R0385,2021,Tax,Current,3,No,clear path to promotion; good training and exam support,long hours in busy season; pay has not kept up with living costs
+R0386,2019,Audit,Former,4,Yes,hybrid working is trusted; managers give useful feedback,pay has not kept up with living costs
+R0387,2020,Consulting,Current,2,No,pay is fair for the level,promotion is slow after year two; office days change at short notice
+R0388,2020,Audit,Current,4,Yes,managers give useful feedback; hybrid working is trusted,no time to use the training budget
+R0389,2021,Audit,Current,3,No,managers give useful feedback; hybrid working is trusted,promotion is slow after year two; pay has not kept up with living costs
+R0390,2020,Audit,Current,4,Yes,workload is fine outside busy season; pay is fair for the level,no time to use the training budget
+R0391,2023,Audit,Current,1,No,good training and exam support,office days change at short notice; promotion is slow after year two; feedback depends on the manager you get
+R0392,2022,Audit,Former,2,No,managers give useful feedback,pay has not kept up with living costs; long hours in busy season
+R0393,2019,Consulting,Former,1,No,good training and exam support,promotion is slow after year two; long hours in busy season; feedback depends on the manager you get
+R0394,2021,Technology,Current,3,No,managers give useful feedback; clear path to promotion,no time to use the training budget; pay has not kept up with living costs
+R0395,2021,Tax,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two
+R0396,2019,Technology,Former,4,Yes,hybrid working is trusted; managers give useful feedback,pay has not kept up with living costs
+R0397,2023,Audit,Current,3,No,pay is fair for the level; clear path to promotion,no time to use the training budget; long hours in busy season
+R0398,2020,Consulting,Current,3,Yes,good training and exam support; hybrid working is trusted,feedback depends on the manager you get; long hours in busy season
+R0399,2020,Consulting,Current,4,Yes,pay is fair for the level; hybrid working is trusted,feedback depends on the manager you get
+R0400,2022,Legal,Former,4,Yes,good training and exam support; pay is fair for the level,feedback depends on the manager you get
+R0401,2020,Consulting,Former,4,Yes,good training and exam support; clear path to promotion,long hours in busy season
+R0402,2023,Consulting,Current,3,Yes,clear path to promotion; good training and exam support,feedback depends on the manager you get; pay has not kept up with living costs
+R0403,2022,Consulting,Current,3,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0404,2021,Tax,Current,3,No,hybrid working is trusted; managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0405,2022,Consulting,Current,3,No,clear path to promotion; pay is fair for the level,feedback depends on the manager you get; long hours in busy season
+R0406,2019,Audit,Current,4,Yes,managers give useful feedback; pay is fair for the level,long hours in busy season
+R0407,2019,Consulting,Current,3,No,good training and exam support; workload is fine outside busy season,pay has not kept up with living costs; feedback depends on the manager you get
+R0408,2022,Audit,Former,2,No,pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0409,2023,Audit,Current,3,No,managers give useful feedback; workload is fine outside busy season,promotion is slow after year two; office days change at short notice
+R0410,2022,Tax,Current,5,Yes,hybrid working is trusted; workload is fine outside busy season; pay is fair for the level,no time to use the training budget
+R0411,2021,Audit,Former,3,Yes,managers give useful feedback; hybrid working is trusted,long hours in busy season; no time to use the training budget
+R0412,2019,Technology,Current,3,No,workload is fine outside busy season; clear path to promotion,pay has not kept up with living costs; no time to use the training budget
+R0413,2020,Consulting,Current,4,Yes,clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0414,2020,Tax,Current,3,Yes,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get; pay has not kept up with living costs
+R0415,2019,Technology,Former,5,Yes,hybrid working is trusted; pay is fair for the level; managers give useful feedback,no time to use the training budget
+R0416,2022,Consulting,Current,4,Yes,pay is fair for the level; good training and exam support,long hours in busy season
+R0417,2020,Audit,Current,3,No,good training and exam support; clear path to promotion,long hours in busy season; pay has not kept up with living costs
+R0418,2023,Tax,Current,4,Yes,managers give useful feedback; pay is fair for the level,long hours in busy season
+R0419,2023,Audit,Current,4,Yes,clear path to promotion; pay is fair for the level,feedback depends on the manager you get
+R0420,2022,Consulting,Current,5,Yes,managers give useful feedback; hybrid working is trusted; good training and exam support,long hours in busy season
+R0421,2023,Audit,Current,5,Yes,managers give useful feedback; good training and exam support; pay is fair for the level,long hours in busy season
+R0422,2022,Consulting,Current,3,Yes,good training and exam support; pay is fair for the level,feedback depends on the manager you get; long hours in busy season
+R0423,2022,Technology,Current,4,Yes,good training and exam support; managers give useful feedback,pay has not kept up with living costs
+R0424,2023,Consulting,Current,5,Yes,hybrid working is trusted; pay is fair for the level; good training and exam support,promotion is slow after year two
+R0425,2022,Audit,Current,5,Yes,pay is fair for the level; hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0426,2020,Technology,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0427,2020,Consulting,Current,2,No,good training and exam support,long hours in busy season; feedback depends on the manager you get
+R0428,2021,Audit,Former,2,No,clear path to promotion,feedback depends on the manager you get; long hours in busy season
+R0429,2023,Technology,Former,4,No,clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0430,2023,Technology,Current,4,Yes,hybrid working is trusted; pay is fair for the level,promotion is slow after year two
+R0431,2020,Consulting,Former,4,Yes,clear path to promotion; managers give useful feedback,office days change at short notice
+R0432,2023,Audit,Current,4,Yes,workload is fine outside busy season; hybrid working is trusted,pay has not kept up with living costs
+R0433,2022,Tax,Current,3,No,managers give useful feedback; hybrid working is trusted,promotion is slow after year two; no time to use the training budget
+R0434,2020,Audit,Current,1,No,hybrid working is trusted,long hours in busy season; feedback depends on the manager you get; pay has not kept up with living costs
+R0435,2022,Audit,Current,4,Yes,good training and exam support; managers give useful feedback,pay has not kept up with living costs
+R0436,2021,Technology,Former,1,Yes,clear path to promotion,long hours in busy season; pay has not kept up with living costs; feedback depends on the manager you get
+R0437,2021,Consulting,Current,5,Yes,managers give useful feedback; pay is fair for the level; workload is fine outside busy season,promotion is slow after year two
+R0438,2021,Consulting,Former,2,No,workload is fine outside busy season,feedback depends on the manager you get; pay has not kept up with living costs
+R0439,2021,Technology,Former,4,No,workload is fine outside busy season; pay is fair for the level,promotion is slow after year two
+R0440,2019,Tax,Current,4,Yes,good training and exam support; managers give useful feedback,promotion is slow after year two
+R0441,2020,Tax,Current,4,Yes,pay is fair for the level; hybrid working is trusted,promotion is slow after year two
+R0442,2021,Audit,Former,2,No,hybrid working is trusted,long hours in busy season; pay has not kept up with living costs
+R0443,2023,Audit,Current,3,Yes,good training and exam support; clear path to promotion,feedback depends on the manager you get; office days change at short notice
+R0444,2022,Audit,Former,2,No,clear path to promotion,pay has not kept up with living costs; feedback depends on the manager you get
+R0445,2021,Technology,Current,4,Yes,clear path to promotion; pay is fair for the level,no time to use the training budget
+R0446,2020,Tax,Former,5,Yes,clear path to promotion; managers give useful feedback; workload is fine outside busy season,no time to use the training budget
+R0447,2022,Audit,Former,2,No,pay is fair for the level,long hours in busy season; feedback depends on the manager you get
+R0448,2019,Audit,Current,4,Yes,hybrid working is trusted; good training and exam support,promotion is slow after year two
+R0449,2019,Consulting,Current,2,No,pay is fair for the level,office days change at short notice; no time to use the training budget
+R0450,2021,Tax,Former,2,No,good training and exam support,promotion is slow after year two; feedback depends on the manager you get
+R0451,2022,Technology,Former,3,Yes,clear path to promotion; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0452,2021,Technology,Former,4,No,hybrid working is trusted; good training and exam support,promotion is slow after year two
+R0453,2020,Technology,Former,4,No,hybrid working is trusted; clear path to promotion,feedback depends on the manager you get
+R0454,2019,Audit,Current,2,Yes,managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0455,2019,Consulting,Former,2,No,clear path to promotion,pay has not kept up with living costs; office days change at short notice
+R0456,2021,Audit,Current,2,No,managers give useful feedback,pay has not kept up with living costs; long hours in busy season
+R0457,2022,Consulting,Current,5,Yes,pay is fair for the level; clear path to promotion; workload is fine outside busy season,office days change at short notice
+R0458,2023,Audit,Former,2,Yes,pay is fair for the level,long hours in busy season; office days change at short notice
+R0459,2022,Tax,Former,4,Yes,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get
+R0460,2019,Audit,Current,4,Yes,managers give useful feedback; workload is fine outside busy season,pay has not kept up with living costs
+R0461,2021,Tax,Former,5,Yes,hybrid working is trusted; workload is fine outside busy season; clear path to promotion,pay has not kept up with living costs
+R0462,2022,Tax,Current,3,No,good training and exam support; hybrid working is trusted,long hours in busy season; pay has not kept up with living costs
+R0463,2019,Consulting,Former,4,Yes,good training and exam support; hybrid working is trusted,pay has not kept up with living costs
+R0464,2022,Audit,Current,5,Yes,hybrid working is trusted; pay is fair for the level; managers give useful feedback,long hours in busy season
+R0465,2023,Audit,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0466,2020,Audit,Current,5,Yes,good training and exam support; hybrid working is trusted; clear path to promotion,pay has not kept up with living costs
+R0467,2023,Audit,Current,5,Yes,managers give useful feedback; hybrid working is trusted; workload is fine outside busy season,promotion is slow after year two
+R0468,2021,Consulting,Former,2,No,hybrid working is trusted,no time to use the training budget; long hours in busy season
+R0469,2021,Consulting,Former,5,Yes,clear path to promotion; pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0470,2022,Audit,Current,3,Yes,managers give useful feedback; good training and exam support,office days change at short notice; promotion is slow after year two
+R0471,2019,Consulting,Former,4,Yes,pay is fair for the level; workload is fine outside busy season,promotion is slow after year two
+R0472,2023,Technology,Former,2,No,managers give useful feedback,office days change at short notice; promotion is slow after year two
+R0473,2023,Technology,Current,3,No,clear path to promotion; workload is fine outside busy season,pay has not kept up with living costs; feedback depends on the manager you get
+R0474,2023,Audit,Current,4,Yes,hybrid working is trusted; good training and exam support,long hours in busy season
+R0475,2023,Consulting,Former,3,No,managers give useful feedback; pay is fair for the level,office days change at short notice; long hours in busy season
+R0476,2020,Audit,Current,5,Yes,hybrid working is trusted; managers give useful feedback; good training and exam support,long hours in busy season
+R0477,2020,Consulting,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,promotion is slow after year two
+R0478,2020,Audit,Current,2,No,good training and exam support,long hours in busy season; feedback depends on the manager you get
+R0479,2022,Audit,Former,4,Yes,managers give useful feedback; workload is fine outside busy season,no time to use the training budget
+R0480,2020,Audit,Current,3,No,good training and exam support; hybrid working is trusted,feedback depends on the manager you get; long hours in busy season
+R0481,2023,Technology,Current,4,Yes,workload is fine outside busy season; hybrid working is trusted,promotion is slow after year two
+R0482,2022,Consulting,Current,3,Yes,managers give useful feedback; workload is fine outside busy season,office days change at short notice; promotion is slow after year two
+R0483,2021,Consulting,Current,5,Yes,managers give useful feedback; clear path to promotion; workload is fine outside busy season,office days change at short notice
+R0484,2023,Audit,Former,2,No,pay is fair for the level,feedback depends on the manager you get; no time to use the training budget
+R0485,2019,Consulting,Current,5,Yes,good training and exam support; clear path to promotion; hybrid working is trusted,long hours in busy season
+R0486,2023,Tax,Current,3,Yes,managers give useful feedback; pay is fair for the level,long hours in busy season; no time to use the training budget
+R0487,2021,Audit,Current,4,No,pay is fair for the level; clear path to promotion,feedback depends on the manager you get
+R0488,2023,Audit,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0489,2021,Consulting,Former,4,Yes,workload is fine outside busy season; good training and exam support,pay has not kept up with living costs
+R0490,2020,Consulting,Current,4,Yes,hybrid working is trusted; clear path to promotion,long hours in busy season
+R0491,2020,Technology,Current,5,Yes,managers give useful feedback; pay is fair for the level; good training and exam support,office days change at short notice
+R0492,2020,Technology,Current,5,Yes,hybrid working is trusted; clear path to promotion; good training and exam support,long hours in busy season
+R0493,2020,Tax,Current,3,Yes,hybrid working is trusted; pay is fair for the level,promotion is slow after year two; long hours in busy season
+R0494,2019,Tax,Current,5,Yes,pay is fair for the level; good training and exam support; hybrid working is trusted,promotion is slow after year two
+R0495,2020,Consulting,Former,2,Yes,good training and exam support,feedback depends on the manager you get; promotion is slow after year two
+R0496,2021,Technology,Current,4,Yes,good training and exam support; workload is fine outside busy season,promotion is slow after year two
+R0497,2020,Tax,Current,3,Yes,pay is fair for the level; good training and exam support,long hours in busy season; office days change at short notice
+R0498,2019,Technology,Current,5,Yes,workload is fine outside busy season; clear path to promotion; pay is fair for the level,office days change at short notice
+R0499,2019,Audit,Current,1,No,hybrid working is trusted,long hours in busy season; pay has not kept up with living costs; feedback depends on the manager you get
+R0500,2023,Audit,Current,4,Yes,good training and exam support; managers give useful feedback,long hours in busy season
+R0501,2019,Audit,Former,3,Yes,pay is fair for the level; hybrid working is trusted,long hours in busy season; feedback depends on the manager you get
+R0502,2020,Audit,Current,4,No,hybrid working is trusted; managers give useful feedback,long hours in busy season
+R0503,2020,Consulting,Former,5,No,clear path to promotion; good training and exam support; managers give useful feedback,long hours in busy season
+R0504,2020,Audit,Former,2,No,good training and exam support,promotion is slow after year two; long hours in busy season
+R0505,2019,Technology,Current,4,Yes,good training and exam support; pay is fair for the level,feedback depends on the manager you get
+R0506,2019,Tax,Current,4,Yes,workload is fine outside busy season; good training and exam support,pay has not kept up with living costs
+R0507,2020,Audit,Current,4,Yes,hybrid working is trusted; workload is fine outside busy season,promotion is slow after year two
+R0508,2022,Technology,Current,4,Yes,hybrid working is trusted; good training and exam support,pay has not kept up with living costs
+R0509,2020,Audit,Former,2,No,pay is fair for the level,long hours in busy season; promotion is slow after year two
+R0510,2020,Audit,Current,4,Yes,clear path to promotion; hybrid working is trusted,feedback depends on the manager you get
+R0511,2022,Technology,Current,2,No,clear path to promotion,feedback depends on the manager you get; no time to use the training budget
+R0512,2021,Consulting,Current,5,Yes,workload is fine outside busy season; good training and exam support; clear path to promotion,feedback depends on the manager you get
+R0513,2021,Audit,Former,3,Yes,good training and exam support; managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0514,2021,Audit,Current,5,Yes,hybrid working is trusted; managers give useful feedback; pay is fair for the level,long hours in busy season
+R0515,2020,Technology,Current,4,Yes,workload is fine outside busy season; clear path to promotion,pay has not kept up with living costs
+R0516,2023,Audit,Current,3,No,managers give useful feedback; hybrid working is trusted,long hours in busy season; no time to use the training budget
+R0517,2019,Audit,Former,4,No,managers give useful feedback; clear path to promotion,long hours in busy season
+R0518,2021,Legal,Current,4,Yes,clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get
+R0519,2023,Tax,Current,4,Yes,hybrid working is trusted; good training and exam support,long hours in busy season
+R0520,2022,Consulting,Current,5,Yes,hybrid working is trusted; managers give useful feedback; good training and exam support,long hours in busy season
+R0521,2022,Audit,Current,1,No,good training and exam support,long hours in busy season; pay has not kept up with living costs; feedback depends on the manager you get
+R0522,2023,Tax,Current,5,Yes,good training and exam support; clear path to promotion; pay is fair for the level,long hours in busy season
+R0523,2021,Tax,Current,5,Yes,good training and exam support; hybrid working is trusted; pay is fair for the level,feedback depends on the manager you get
+R0524,2022,Technology,Former,2,No,managers give useful feedback,pay has not kept up with living costs; long hours in busy season
+R0525,2022,Consulting,Current,4,Yes,managers give useful feedback; pay is fair for the level,promotion is slow after year two
+R0526,2023,Tax,Current,4,Yes,workload is fine outside busy season; hybrid working is trusted,feedback depends on the manager you get
+R0527,2019,Tax,Former,3,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get; promotion is slow after year two
+R0528,2019,Audit,Former,3,Yes,managers give useful feedback; good training and exam support,long hours in busy season; office days change at short notice
+R0529,2020,Tax,Former,5,Yes,clear path to promotion; pay is fair for the level; managers give useful feedback,no time to use the training budget
+R0530,2020,Consulting,Current,4,Yes,hybrid working is trusted; pay is fair for the level,feedback depends on the manager you get
+R0531,2019,Consulting,Former,2,No,good training and exam support,long hours in busy season; office days change at short notice
+R0532,2022,Audit,Current,3,Yes,workload is fine outside busy season; pay is fair for the level,feedback depends on the manager you get; no time to use the training budget
+R0533,2023,Tax,Current,4,Yes,clear path to promotion; workload is fine outside busy season,pay has not kept up with living costs
+R0534,2022,Tax,Current,4,Yes,clear path to promotion; managers give useful feedback,office days change at short notice
+R0535,2021,Tax,Current,5,Yes,workload is fine outside busy season; hybrid working is trusted; clear path to promotion,pay has not kept up with living costs
+R0536,2021,Audit,Former,3,Yes,pay is fair for the level; clear path to promotion,long hours in busy season; feedback depends on the manager you get
+R0537,2020,Tax,Former,3,No,clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get; office days change at short notice
+R0538,2021,Tax,Current,4,Yes,pay is fair for the level; hybrid working is trusted,long hours in busy season
+R0539,2020,Consulting,Former,5,Yes,clear path to promotion; good training and exam support; managers give useful feedback,office days change at short notice
+R0540,2022,Audit,Former,5,Yes,managers give useful feedback; clear path to promotion; hybrid working is trusted,no time to use the training budget
+R0541,2021,Audit,Current,3,No,hybrid working is trusted; clear path to promotion,pay has not kept up with living costs; long hours in busy season
+R0542,2023,Legal,Current,4,Yes,clear path to promotion; pay is fair for the level,feedback depends on the manager you get
+R0543,2022,Technology,Current,5,Yes,managers give useful feedback; workload is fine outside busy season; hybrid working is trusted,promotion is slow after year two
+R0544,2021,Consulting,Current,4,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get
+R0545,2023,Technology,Former,4,Yes,good training and exam support; workload is fine outside busy season,pay has not kept up with living costs
+R0546,2019,Technology,Current,3,No,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get; office days change at short notice
+R0547,2021,Tax,Current,4,Yes,pay is fair for the level; managers give useful feedback,promotion is slow after year two
+R0548,2021,Tax,Current,5,Yes,hybrid working is trusted; workload is fine outside busy season; managers give useful feedback,pay has not kept up with living costs
+R0549,2020,Technology,Former,4,Yes,managers give useful feedback; clear path to promotion,pay has not kept up with living costs
+R0550,2019,Consulting,Current,3,No,managers give useful feedback; good training and exam support,pay has not kept up with living costs; long hours in busy season
+R0551,2019,Consulting,Current,5,Yes,clear path to promotion; hybrid working is trusted; good training and exam support,long hours in busy season
+R0552,2023,Technology,Current,4,Yes,workload is fine outside busy season; managers give useful feedback,promotion is slow after year two
+R0553,2021,Audit,Current,3,No,workload is fine outside busy season; clear path to promotion,feedback depends on the manager you get; no time to use the training budget
+R0554,2019,Consulting,Current,5,Yes,good training and exam support; clear path to promotion; hybrid working is trusted,feedback depends on the manager you get
+R0555,2022,Consulting,Former,2,No,good training and exam support,feedback depends on the manager you get; office days change at short notice
+R0556,2023,Consulting,Former,3,Yes,hybrid working is trusted; workload is fine outside busy season,feedback depends on the manager you get; pay has not kept up with living costs
+R0557,2022,Tax,Former,3,No,workload is fine outside busy season; good training and exam support,feedback depends on the manager you get; promotion is slow after year two
+R0558,2020,Audit,Current,4,Yes,good training and exam support; managers give useful feedback,long hours in busy season
+R0559,2022,Consulting,Former,4,Yes,good training and exam support; workload is fine outside busy season,feedback depends on the manager you get
+R0560,2020,Audit,Current,1,No,clear path to promotion,feedback depends on the manager you get; long hours in busy season; office days change at short notice
+R0561,2022,Audit,Current,4,No,pay is fair for the level; workload is fine outside busy season,promotion is slow after year two
+R0562,2020,Technology,Former,4,Yes,hybrid working is trusted; workload is fine outside busy season,promotion is slow after year two
+R0563,2022,Consulting,Current,4,No,clear path to promotion; pay is fair for the level,long hours in busy season
+R0564,2021,Consulting,Current,4,Yes,workload is fine outside busy season; hybrid working is trusted,feedback depends on the manager you get
+R0565,2022,Technology,Current,4,Yes,pay is fair for the level; managers give useful feedback,promotion is slow after year two
+R0566,2023,Consulting,Current,4,Yes,pay is fair for the level; workload is fine outside busy season,feedback depends on the manager you get
+R0567,2020,Consulting,Former,3,No,good training and exam support; pay is fair for the level,promotion is slow after year two; office days change at short notice
+R0568,2021,Technology,Current,4,Yes,managers give useful feedback; hybrid working is trusted,no time to use the training budget
+R0569,2020,Audit,Former,5,Yes,pay is fair for the level; hybrid working is trusted; good training and exam support,long hours in busy season
+R0570,2020,Audit,Current,4,Yes,hybrid working is trusted; good training and exam support,long hours in busy season
+R0571,2021,Audit,Former,3,No,good training and exam support; workload is fine outside busy season,office days change at short notice; promotion is slow after year two
+R0572,2022,Consulting,Current,4,Yes,workload is fine outside busy season; good training and exam support,promotion is slow after year two
+R0573,2019,Audit,Former,1,No,workload is fine outside busy season,feedback depends on the manager you get; pay has not kept up with living costs; no time to use the training budget
+R0574,2023,Tax,Current,3,Yes,hybrid working is trusted; managers give useful feedback,long hours in busy season; promotion is slow after year two
+R0575,2019,Consulting,Former,5,Yes,good training and exam support; clear path to promotion; managers give useful feedback,pay has not kept up with living costs
+R0576,2020,Tax,Current,4,Yes,clear path to promotion; good training and exam support,long hours in busy season
+R0577,2022,Consulting,Current,2,No,good training and exam support,long hours in busy season; promotion is slow after year two
+R0578,2022,Audit,Current,5,Yes,workload is fine outside busy season; managers give useful feedback; clear path to promotion,no time to use the training budget
+R0579,2019,Tax,Current,4,Yes,managers give useful feedback; pay is fair for the level,promotion is slow after year two
+R0580,2019,Consulting,Current,4,Yes,good training and exam support; workload is fine outside busy season,promotion is slow after year two
+R0581,2021,Audit,Current,4,No,good training and exam support; clear path to promotion,long hours in busy season
+R0582,2019,Audit,Former,4,Yes,clear path to promotion; hybrid working is trusted,long hours in busy season
+R0583,2019,Tax,Current,4,No,clear path to promotion; workload is fine outside busy season,feedback depends on the manager you get
+R0584,2022,Tax,Former,4,Yes,managers give useful feedback; clear path to promotion,long hours in busy season
+R0585,2022,Audit,Former,4,Yes,pay is fair for the level; managers give useful feedback,long hours in busy season
+R0586,2019,Consulting,Current,4,Yes,clear path to promotion; hybrid working is trusted,pay has not kept up with living costs
+R0587,2020,Audit,Current,4,Yes,workload is fine outside busy season; managers give useful feedback,promotion is slow after year two
+R0588,2022,Tax,Current,5,Yes,clear path to promotion; managers give useful feedback; hybrid working is trusted,long hours in busy season
+R0589,2023,Tax,Former,2,No,workload is fine outside busy season,promotion is slow after year two; feedback depends on the manager you get
+R0590,2023,Audit,Current,2,No,managers give useful feedback,long hours in busy season; pay has not kept up with living costs
+R0591,2019,Audit,Current,4,Yes,good training and exam support; managers give useful feedback,long hours in busy season
+R0592,2022,Tax,Current,3,Yes,clear path to promotion; good training and exam support,pay has not kept up with living costs; feedback depends on the manager you get
+R0593,2020,Tax,Former,5,Yes,workload is fine outside busy season; clear path to promotion; good training and exam support,pay has not kept up with living costs
+R0594,2021,Tax,Current,4,Yes,good training and exam support; managers give useful feedback,promotion is slow after year two
+R0595,2020,Consulting,Former,4,No,workload is fine outside busy season; managers give useful feedback,office days change at short notice
+R0596,2021,Audit,Former,4,Yes,clear path to promotion; managers give useful feedback,long hours in busy season
+R0597,2019,Audit,Former,3,Yes,pay is fair for the level; good training and exam support,feedback depends on the manager you get; long hours in busy season
+R0598,2022,Audit,Former,1,No,good training and exam support,promotion is slow after year two; feedback depends on the manager you get; long hours in busy season
+R0599,2020,Audit,Former,5,Yes,clear path to promotion; good training and exam support; pay is fair for the level,feedback depends on the manager you get
+R0600,2022,Technology,Current,4,Yes,clear path to promotion; pay is fair for the level,feedback depends on the manager you get
