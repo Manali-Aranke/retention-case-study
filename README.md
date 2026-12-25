@@ -6,6 +6,8 @@ In 2026 I went back to it before reusing it, and checked every fact and every so
 
 **Result: 5 of the 6 facts in the report did not hold up, and the sentiment finding rested on 16 reviews.**
 
+**Tools:** Python, claim log in CSV. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
+
 This is coursework built on public sources. I have no connection to PwC, and nothing here is the firm's own data.
 
 ## The question
